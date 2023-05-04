@@ -1,1 +1,1 @@
-Welcome to the p2p-tunnel wiki!
+1. 无法保证100%能打洞成功
