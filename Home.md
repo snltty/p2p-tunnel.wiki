@@ -16,10 +16,10 @@
         2. linux 命令 ip route
         3. 如果未发现虚拟网卡，则安装失败，可以进入程序根目录尝试执行虚拟网卡软件，如果报错，则虚拟自行下载合适你系统版本的虚拟网卡软件
 
-```
-tun2socks-windows.exe  -proxy socks5://127.0.0.1:5413
-./tun2socks-linux -proxy socks5://127.0.0.1:5413
-```
+        ```
+         tun2socks-windows.exe  -proxy socks5://127.0.0.1:5413
+         ./tun2socks-linux -proxy socks5://127.0.0.1:5413
+        ```
 
 2. **服务器代理穿透**，这些功能，如果无法通信，则应该检查以下几个地方
     1. 是否已经成功连接服务器
