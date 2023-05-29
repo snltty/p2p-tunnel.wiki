@@ -13,6 +13,8 @@
         1. windows 进 cmd  命令 route print
         2. linux 命令 ip route
         3. 未发现虚拟网卡，则可以尝试运行虚拟网卡软件，如无法运行，说明需要自行下载合适你系统版本的虚拟网卡软件进行同名替换
+            1. wintun.dll https://www.wintun.net/builds/wintun-0.14.1.zip
+            2. tun2socks https://github.com/xjasonlyu/tun2socks/releases
 
         ```
          tun2socks-windows.exe -device p2p-tunnel -proxy socks5://127.0.0.1:5413
