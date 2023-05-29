@@ -15,8 +15,8 @@
         3. 未发现虚拟网卡，则可以尝试运行虚拟网卡软件，如无法运行，说明需要自行下载合适你系统版本的虚拟网卡软件进行同名替换
 
         ```
-         tun2socks-windows.exe  -proxy socks5://127.0.0.1:5413
-         ./tun2socks-linux -proxy socks5://127.0.0.1:5413
+         tun2socks-windows.exe -device p2p-tunnel -proxy socks5://127.0.0.1:5413
+         ./tun2socks-linux -device p2p-tunnel -proxy socks5://127.0.0.1:5413
         ```
 
 2. **服务器代理穿透**，如果无法通信，则应该检查以下几个地方
